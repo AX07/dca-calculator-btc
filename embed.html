@@ -25,11 +25,14 @@
             padding: 0;
         }
 
+        html {
+            background-color: transparent;
+        }
+
         body {
             font-family: 'Inter', sans-serif;
             color: var(--text-primary);
-            background-color: var(--background-start);
-            background-image: radial-gradient(circle at top left, var(--background-start), var(--background-end));
+            background-color: transparent;
             display: flex;
             justify-content: center;
             align-items: center;
@@ -63,9 +66,7 @@
             font-size: 2rem;
             font-weight: 700;
             margin-bottom: 0.5rem;
-            background: -webkit-linear-gradient(45deg, var(--bitcoin-orange), #ffd700);
-            -webkit-background-clip: text;
-            -webkit-text-fill-color: transparent;
+            color: var(--text-primary);
         }
 
         .header p {
